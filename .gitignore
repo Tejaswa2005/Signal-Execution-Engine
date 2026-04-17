@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Env files
+.env
+
+# Venv
+venv/
+.env/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
